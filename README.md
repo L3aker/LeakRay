@@ -3,6 +3,11 @@
 
 # LeakRay
 
+[![Official Website](https://img.shields.io/badge/Official-Website-111111?style=for-the-badge&logo=googlechrome)](https://l3aker.github.io/LeakRay/)
+[![Download](https://img.shields.io/badge/Download-Android-3DDC84?style=for-the-badge&logo=android)](https://github.com/L3aker/LeakRay/releases)
+[![Telegram](https://img.shields.io/badge/Telegram-Community-26A5E4?style=for-the-badge&logo=telegram)](https://t.me/Leaker_team)
+
+
 ### Privacy Without Compromise.
 
 A modern, privacy-focused Android VPN client designed for security, performance, and advanced network control.
