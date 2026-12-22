@@ -65,6 +65,11 @@ Suggestions, feature requests, and bug reports are welcome through GitHub Issues
 
 <div align="center">
 
+![Downloads](https://img.shields.io/github/downloads/L3aker/LeakRay/total?style=for-the-badge&color=blue)
+![Stars](https://img.shields.io/github/stars/L3aker/LeakRay?style=for-the-badge&color=yellow)
+![Release](https://img.shields.io/github/v/release/L3aker/LeakRay?style=for-the-badge)
+![Issues](https://img.shields.io/github/issues/L3aker/LeakRay?style=for-the-badge)
+
 **LeakRay**
 
 Privacy. Security. Performance.
